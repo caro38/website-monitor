@@ -12468,5 +12468,150 @@
         "ok": true
       }
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "items": [
+      {
+        "title": "影音多媒體",
+        "url": "https://www.forest.gov.tw/multimedia",
+        "depth": 1,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "title": "台灣木材標章",
+        "url": "https://www.forest.gov.tw/0003225",
+        "depth": 1,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "title": "計畫與報告",
+        "url": "https://www.forest.gov.tw/research",
+        "depth": 1,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "title": "臺中分署",
+        "url": "https://taichung.forest.gov.tw",
+        "depth": 2,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "title": "2026/12/08   業務公告 森林管理組   編入屏東縣琉球鄉編號第2412號漁業、土砂捍止保安林面積3.118600公頃，併公告該號保安林115年檢訂結果，並自即日生效。",
+        "url": "https://www.forest.gov.tw/0004548/0079773",
+        "depth": 2,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "title": "2026/12/16   最新消息 屏東分署   黑熊救援應變能力　 邀集多單位聯合辦理臺灣黑熊救傷應變演練",
+        "url": "https://www.forest.gov.tw/news/0079809",
+        "depth": 2,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "title": "社區林業計畫申辦",
+        "url": "https://communityforestry.forest.gov.tw/",
+        "depth": 2,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "title": "2026/11/23   廉政宣導    115年度「能源轉型 廉『結』透明」",
+        "url": "https://www.forest.gov.tw/0004771/0079698",
+        "depth": 2,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "title": "國有林防災應變及堰塞湖監測系統",
+        "url": "https://qlakenew.forest.gov.tw/public/",
+        "depth": 3,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "title": "自然碳匯與生物多樣性專案媒合平臺",
+        "url": "https://esg.forest.gov.tw/ForestESG",
+        "depth": 3,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "title": "臺灣原生樹木種苗網",
+        "url": "https://theme.forest.gov.tw/forestplant/",
+        "depth": 3,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "title": "阿里山林鐵路訂票系統線上訂票， 輕鬆搭乘阿里山森林鐵路！了解更多",
+        "url": "https://afrts.forest.gov.tw/TP01_1.aspx",
+        "depth": 3,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "title": "森林旅遊地圖",
+        "url": "https://theme.forest.gov.tw/smartmap/",
+        "depth": 3,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "title": "臺灣木材網",
+        "url": "https://taiwanwood.forest.gov.tw/zh-tw/",
+        "depth": 3,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "title": "數位儀表板",
+        "url": "https://theme.forest.gov.tw/dashboard/",
+        "depth": 3,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "title": "山海圳國家綠道",
+        "url": "https://recreation.forest.gov.tw/Topic/MSTW",
+        "depth": 4,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "title": "生態調查資料庫系統",
+        "url": "https://ecollect.forest.gov.tw/Ecological/ProjectManager/ResultPresentation.aspx",
+        "depth": 4,
+        "status": 0,
+        "ok": false
+      },
+      {
+        "title": "觀看更多數據",
+        "url": "https://theme.forest.gov.tw/dashboard/0010405.html",
+        "depth": 4,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "title": "觀看更多數據",
+        "url": "https://theme.forest.gov.tw/dashboard/0010406.html",
+        "depth": 4,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "title": "花蓮分署",
+        "url": "https://www.facebook.com/hualien.forest.gov.tw/?locale=zh_TW",
+        "depth": 4,
+        "status": 200,
+        "ok": true
+      }
+    ]
   }
 ]
